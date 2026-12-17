@@ -1,0 +1,25 @@
+{
+ "name": "Make It Now Home Services",
+ "short_name": "Make It Now",
+ "start_url": "/make-it-now-home-services-preview/",
+ "display": "standalone",
+ "background_color": "#F4F6F8",
+ "theme_color": "#3350FF",
+ "icons": [
+  {
+   "src": "/make-it-now-home-services-preview/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/make-it-now-home-services-preview/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/make-it-now-home-services-preview/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
